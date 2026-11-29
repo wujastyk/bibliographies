@@ -1,5 +1,5 @@
 """
-Glossary databases (plants.bib, animals.bib, minerals.bib) -> JSON records.
+Glossary databases (plants.bib, animals.bib, minerals.bib, anatomy.bib) -> JSON records.
 
 These files use the bib2gls / glossaries-extra convention:
 

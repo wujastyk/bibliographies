@@ -40,6 +40,7 @@ GLOSSARIES = [
     ("plants.bib", "plants", "Flora (plants.bib)", "Plant"),
     ("animals.bib", "animals", "Fauna (animals.bib)", "Animal"),
     ("minerals.bib", "minerals", "Minerals (minerals.bib)", "Mineral"),
+    ("anatomy.bib", "anatomy", "Anatomical terms (anatomy.bib)", "Anatomy"),
 ]
 
 # Fields that are personal working notes, local file paths, or otherwise
